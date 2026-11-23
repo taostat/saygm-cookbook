@@ -1,91 +1,91 @@
 {
   "build-ai-agent-claude-python": {
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-11-23",
     "usage": {
       "claude-haiku-4-5": {
-        "input_tokens": 2224,
-        "output_tokens": 207,
+        "input_tokens": 2226,
+        "output_tokens": 224,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       }
     }
   },
   "customer-support-agent": {
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-11-23",
     "usage": {
       "claude-haiku-4-5": {
         "input_tokens": 2048,
-        "output_tokens": 227,
+        "output_tokens": 259,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       },
       "deepseek-v4-flash-0731": {
-        "input_tokens": 2638,
-        "output_tokens": 572,
+        "input_tokens": 2763,
+        "output_tokens": 599,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       }
     }
   },
   "openai-agents-sdk-other-models": {
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-11-23",
     "usage": {
       "deepseek-v4-flash-0731": {
-        "input_tokens": 888,
-        "output_tokens": 137,
+        "input_tokens": 895,
+        "output_tokens": 116,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       },
       "gpt-5.4-nano": {
         "input_tokens": 201,
-        "output_tokens": 47,
+        "output_tokens": 45,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       }
     }
   },
   "pydantic-ai-any-model": {
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-11-23",
     "usage": {
       "claude-haiku-4-5": {
         "input_tokens": 1268,
-        "output_tokens": 240,
+        "output_tokens": 213,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       },
       "deepseek-v4-flash-0731": {
-        "input_tokens": 867,
-        "output_tokens": 144,
+        "input_tokens": 865,
+        "output_tokens": 174,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       },
       "gpt-5.4-nano": {
         "input_tokens": 175,
-        "output_tokens": 72,
+        "output_tokens": 71,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       }
     }
   },
   "shopify-store-assistant": {
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-11-23",
     "usage": {
       "claude-haiku-4-5": {
-        "input_tokens": 2415,
-        "output_tokens": 144,
+        "input_tokens": 2355,
+        "output_tokens": 158,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       },
       "deepseek-v4-flash-0731": {
-        "input_tokens": 8854,
-        "output_tokens": 1997,
+        "input_tokens": 10308,
+        "output_tokens": 2694,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       }
     }
   },
   "vercel-ai-sdk-website-chatbot": {
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-11-23",
     "usage": {
       "claude-haiku-4-5": {
         "input_tokens": 34,
@@ -95,7 +95,7 @@
       },
       "deepseek-v4-flash-0731": {
         "input_tokens": 110,
-        "output_tokens": 92,
+        "output_tokens": 36,
         "cache_read_input_tokens": 0,
         "cache_creation_input_tokens": 0
       }
