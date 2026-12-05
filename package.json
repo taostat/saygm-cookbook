@@ -19,13 +19,13 @@
   },
   "devDependencies": {
     "@saygm-cookbook/shared": "workspace:*",
-    "@types/node": "22.20.4",
-    "oxc-parser": "0.150.0",
-    "oxfmt": "0.68.0",
-    "oxlint": "1.83.0",
+    "@types/node": "26.6.11",
+    "oxc-parser": "0.160.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "typescript": "7.0.2",
-    "vite": "8.3.0",
-    "vitest": "5.0.1"
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=22.18"
