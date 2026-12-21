@@ -43,50 +43,6 @@
         "cache_write": 20000000000
       }
     },
-    "claude-fable-5-1": {
-      "api_shapes": [
-        "messages",
-        "chat.completions"
-      ],
-      "available": true,
-      "tools": true,
-      "confidential": false,
-      "pricing": {
-        "input_per_mtok_ndollars": 5150000000,
-        "output_per_mtok_ndollars": 25750000000,
-        "cache_read_per_mtok_ndollars": 128750000,
-        "cache_write_5m_per_mtok_ndollars": 6437500000,
-        "cache_write_1h_per_mtok_ndollars": 10300000000
-      },
-      "budget_rates": {
-        "input": 10000000000,
-        "output": 50000000000,
-        "cache_read": 10000000000,
-        "cache_write": 20000000000
-      }
-    },
-    "claude-fable-5-2": {
-      "api_shapes": [
-        "messages",
-        "chat.completions"
-      ],
-      "available": true,
-      "tools": true,
-      "confidential": false,
-      "pricing": {
-        "input_per_mtok_ndollars": 4120000000,
-        "output_per_mtok_ndollars": 20600000000,
-        "cache_read_per_mtok_ndollars": 103000000,
-        "cache_write_5m_per_mtok_ndollars": 5150000000,
-        "cache_write_1h_per_mtok_ndollars": 8240000000
-      },
-      "budget_rates": {
-        "input": 8000000000,
-        "output": 40000000000,
-        "cache_read": 8000000000,
-        "cache_write": 16000000000
-      }
-    },
     "claude-haiku-4-5": {
       "api_shapes": [
         "messages",
@@ -107,34 +63,6 @@
         "output": 5000000000,
         "cache_read": 1000000000,
         "cache_write": 2000000000
-      }
-    },
-    "claude-haiku-5-5": {
-      "api_shapes": [
-        "messages",
-        "chat.completions"
-      ],
-      "available": true,
-      "tools": true,
-      "confidential": false,
-      "pricing": {
-        "input_per_mtok_ndollars": 51500000,
-        "output_per_mtok_ndollars": 257500000,
-        "cache_read_per_mtok_ndollars": 5150000,
-        "cache_write_5m_per_mtok_ndollars": 64375000,
-        "cache_write_1h_per_mtok_ndollars": 103000000,
-        "long_context_threshold_tokens": 100000,
-        "long_context_input_per_mtok_ndollars": 257500000,
-        "long_context_output_per_mtok_ndollars": 1287500000,
-        "long_context_cache_read_per_mtok_ndollars": 25750000,
-        "long_context_cache_write_5m_per_mtok_ndollars": 321875000,
-        "long_context_cache_write_1h_per_mtok_ndollars": 515000000
-      },
-      "budget_rates": {
-        "input": 500000000,
-        "output": 2500000000,
-        "cache_read": 500000000,
-        "cache_write": 500000000
       }
     },
     "claude-opus-4-7": {
@@ -225,28 +153,6 @@
         "cache_write": 8000000000
       }
     },
-    "claude-sonnet-4-6": {
-      "api_shapes": [
-        "messages",
-        "chat.completions"
-      ],
-      "available": true,
-      "tools": true,
-      "confidential": false,
-      "pricing": {
-        "input_per_mtok_ndollars": 1545000000,
-        "output_per_mtok_ndollars": 7725000000,
-        "cache_read_per_mtok_ndollars": 154500000,
-        "cache_write_5m_per_mtok_ndollars": 1931250000,
-        "cache_write_1h_per_mtok_ndollars": 3090000000
-      },
-      "budget_rates": {
-        "input": 3000000000,
-        "output": 15000000000,
-        "cache_read": 3000000000,
-        "cache_write": 6000000000
-      }
-    },
     "claude-sonnet-5": {
       "api_shapes": [
         "messages",
@@ -269,28 +175,6 @@
         "cache_write": 4000000000
       }
     },
-    "claude-sonnet-5-5": {
-      "api_shapes": [
-        "messages",
-        "chat.completions"
-      ],
-      "available": true,
-      "tools": true,
-      "confidential": false,
-      "pricing": {
-        "input_per_mtok_ndollars": 1030000000,
-        "output_per_mtok_ndollars": 5150000000,
-        "cache_read_per_mtok_ndollars": 51500000,
-        "cache_write_5m_per_mtok_ndollars": 1287500000,
-        "cache_write_1h_per_mtok_ndollars": 2060000000
-      },
-      "budget_rates": {
-        "input": 2000000000,
-        "output": 10000000000,
-        "cache_read": 2000000000,
-        "cache_write": 4000000000
-      }
-    },
     "deepseek-v4-flash-0731": {
       "api_shapes": [
         "chat.completions"
@@ -299,9 +183,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 35440240,
-        "output_per_mtok_ndollars": 106320720,
-        "cache_read_per_mtok_ndollars": 1127644
+        "input_per_mtok_ndollars": 67934680,
+        "output_per_mtok_ndollars": 203804040,
+        "cache_read_per_mtok_ndollars": 2161558
       },
       "budget_rates": {
         "input": 440000000,
@@ -318,9 +202,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 61800000,
-        "output_per_mtok_ndollars": 247200000,
-        "cache_read_per_mtok_ndollars": 1236000
+        "input_per_mtok_ndollars": 63592200,
+        "output_per_mtok_ndollars": 254368800,
+        "cache_read_per_mtok_ndollars": 1271844
       },
       "budget_rates": {
         "input": 300000000,
@@ -337,15 +221,53 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 64890000,
-        "output_per_mtok_ndollars": 259560000,
-        "cache_read_per_mtok_ndollars": 1297800
+        "input_per_mtok_ndollars": 64241100,
+        "output_per_mtok_ndollars": 256964400,
+        "cache_read_per_mtok_ndollars": 1284822
       },
       "budget_rates": {
         "input": 300000000,
         "output": 1200000000,
         "cache_read": 300000000,
         "cache_write": 300000000
+      }
+    },
+    "deepseek-v4.1-flash-1214": {
+      "api_shapes": [
+        "chat.completions"
+      ],
+      "available": true,
+      "tools": true,
+      "confidential": false,
+      "pricing": {
+        "input_per_mtok_ndollars": 154500000,
+        "output_per_mtok_ndollars": 618000000,
+        "cache_read_per_mtok_ndollars": 3090000
+      },
+      "budget_rates": {
+        "input": 300000000,
+        "output": 1200000000,
+        "cache_read": 300000000,
+        "cache_write": 300000000
+      }
+    },
+    "deepseek-v4.1-flash-1214-tee": {
+      "api_shapes": [
+        "chat.completions"
+      ],
+      "available": true,
+      "tools": true,
+      "confidential": true,
+      "pricing": {
+        "input_per_mtok_ndollars": 350000000,
+        "output_per_mtok_ndollars": 1400000000,
+        "cache_read_per_mtok_ndollars": 49000000
+      },
+      "budget_rates": {
+        "input": 350000000,
+        "output": 1400000000,
+        "cache_read": 350000000,
+        "cache_write": 350000000
       }
     },
     "ergo-1.0": {
@@ -356,9 +278,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 679800000,
-        "output_per_mtok_ndollars": 2039400000,
-        "cache_read_per_mtok_ndollars": 20394000
+        "input_per_mtok_ndollars": 813597000,
+        "output_per_mtok_ndollars": 2440791000,
+        "cache_read_per_mtok_ndollars": 24407910
       },
       "budget_rates": {
         "input": 1000000000,
@@ -375,9 +297,9 @@
       "tools": true,
       "confidential": true,
       "pricing": {
-        "input_per_mtok_ndollars": 1000000000,
-        "output_per_mtok_ndollars": 3000000000,
-        "cache_read_per_mtok_ndollars": 30005000
+        "input_per_mtok_ndollars": 960063000,
+        "output_per_mtok_ndollars": 2880189000,
+        "cache_read_per_mtok_ndollars": 28801890
       },
       "budget_rates": {
         "input": 1000000000,
@@ -385,18 +307,6 @@
         "cache_read": 1000000000,
         "cache_write": 1000000000
       }
-    },
-    "flux.2-klein-4b": {
-      "api_shapes": [
-        "images.generations"
-      ],
-      "available": true,
-      "tools": true,
-      "confidential": false,
-      "pricing": {
-        "output_per_image_ndollars": 15000000
-      },
-      "budget_rates": null
     },
     "gemini-3-pro-image": {
       "api_shapes": [
@@ -586,27 +496,44 @@
         "cache_write": 750000000
       }
     },
-    "gemini-4-argon": {
+    "gemini-3.8-flash-lite-tts": {
       "api_shapes": [
-        "generateContent",
-        "streamGenerateContent"
+        "interactions",
+        "generateContent"
       ],
       "available": true,
-      "tools": true,
+      "tools": false,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 2060000000,
-        "output_per_mtok_ndollars": 10300000000,
-        "cache_read_per_mtok_ndollars": 103000000,
-        "audio_input_per_mtok_ndollars": 2060000000,
-        "audio_output_per_mtok_ndollars": 10300000000,
-        "image_input_per_mtok_ndollars": 2060000000
+        "input_per_mtok_ndollars": 257500000,
+        "output_per_mtok_ndollars": 0,
+        "audio_output_per_mtok_ndollars": 3090000000
       },
       "budget_rates": {
-        "input": 4000000000,
-        "output": 20000000000,
-        "cache_read": 4000000000,
-        "cache_write": 4000000000
+        "input": 500000000,
+        "output": 0,
+        "cache_read": 500000000,
+        "cache_write": 500000000
+      }
+    },
+    "gemini-3.8-flash-tts": {
+      "api_shapes": [
+        "interactions",
+        "generateContent"
+      ],
+      "available": true,
+      "tools": false,
+      "confidential": false,
+      "pricing": {
+        "input_per_mtok_ndollars": 257500000,
+        "output_per_mtok_ndollars": 0,
+        "audio_output_per_mtok_ndollars": 4635000000
+      },
+      "budget_rates": {
+        "input": 500000000,
+        "output": 0,
+        "cache_read": 500000000,
+        "cache_write": 500000000
       }
     },
     "gemini-4-carbon": {
@@ -709,19 +636,38 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 772500000,
-        "output_per_mtok_ndollars": 3862500000,
-        "cache_read_per_mtok_ndollars": 772500000,
-        "audio_input_per_mtok_ndollars": 772500000,
-        "audio_output_per_mtok_ndollars": 3862500000,
-        "image_input_per_mtok_ndollars": 772500000,
-        "image_output_per_mtok_ndollars": 15450000000
+        "input_per_mtok_ndollars": 1158750000,
+        "output_per_mtok_ndollars": 5793750000,
+        "cache_read_per_mtok_ndollars": 1158750000,
+        "audio_input_per_mtok_ndollars": 1158750000,
+        "audio_output_per_mtok_ndollars": 5793750000,
+        "image_input_per_mtok_ndollars": 1158750000,
+        "image_output_per_mtok_ndollars": 23175000000
       },
       "budget_rates": {
         "input": 1500000000,
         "output": 7500000000,
         "cache_read": 1500000000,
         "cache_write": 1500000000
+      }
+    },
+    "gemma-4-26b-a4b-it-tee": {
+      "api_shapes": [
+        "chat.completions"
+      ],
+      "available": true,
+      "tools": true,
+      "confidential": true,
+      "pricing": {
+        "input_per_mtok_ndollars": 32000000,
+        "output_per_mtok_ndollars": 117000000,
+        "cache_read_per_mtok_ndollars": 8640000
+      },
+      "budget_rates": {
+        "input": 32000000,
+        "output": 117000000,
+        "cache_read": 32000000,
+        "cache_write": 32000000
       }
     },
     "gemma-4-31b-turbo-tee": {
@@ -734,7 +680,7 @@
       "pricing": {
         "input_per_mtok_ndollars": 117420000,
         "output_per_mtok_ndollars": 362045000,
-        "cache_read_per_mtok_ndollars": 11742000
+        "cache_read_per_mtok_ndollars": 69277800
       },
       "budget_rates": {
         "input": 120000000,
@@ -751,9 +697,9 @@
       "tools": true,
       "confidential": true,
       "pricing": {
-        "input_per_mtok_ndollars": 1211280000,
-        "output_per_mtok_ndollars": 3806880000,
-        "cache_read_per_mtok_ndollars": 224952000
+        "input_per_mtok_ndollars": 1369900000,
+        "output_per_mtok_ndollars": 4305400000,
+        "cache_read_per_mtok_ndollars": 254410000
       },
       "budget_rates": {
         "input": 1400000000,
@@ -770,9 +716,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 504555800,
-        "output_per_mtok_ndollars": 1585746800,
-        "cache_read_per_mtok_ndollars": 93703220
+        "input_per_mtok_ndollars": 504267400,
+        "output_per_mtok_ndollars": 1584840400,
+        "cache_read_per_mtok_ndollars": 93649660
       },
       "budget_rates": {
         "input": 1400000000,
@@ -791,7 +737,7 @@
       "pricing": {
         "input_per_mtok_ndollars": 1369900000,
         "output_per_mtok_ndollars": 4305400000,
-        "cache_read_per_mtok_ndollars": 293550000
+        "cache_read_per_mtok_ndollars": 254410000
       },
       "budget_rates": {
         "input": 1400000000,
@@ -808,9 +754,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 830592000,
-        "output_per_mtok_ndollars": 2610432000,
-        "cache_read_per_mtok_ndollars": 154252800
+        "input_per_mtok_ndollars": 757050000,
+        "output_per_mtok_ndollars": 2379300000,
+        "cache_read_per_mtok_ndollars": 140595000
       },
       "budget_rates": {
         "input": 1400000000,
@@ -827,9 +773,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 133951500,
-        "output_per_mtok_ndollars": 446505000,
-        "cache_read_per_mtok_ndollars": 26790300
+        "input_per_mtok_ndollars": 121900500,
+        "output_per_mtok_ndollars": 406335000,
+        "cache_read_per_mtok_ndollars": 24380100
       },
       "budget_rates": {
         "input": 150000000,
@@ -846,9 +792,9 @@
       "tools": true,
       "confidential": true,
       "pricing": {
-        "input_per_mtok_ndollars": 146744100,
-        "output_per_mtok_ndollars": 489147000,
-        "cache_read_per_mtok_ndollars": 29348820
+        "input_per_mtok_ndollars": 144225750,
+        "output_per_mtok_ndollars": 480752500,
+        "cache_read_per_mtok_ndollars": 28845150
       },
       "budget_rates": {
         "input": 150000000,
@@ -1266,15 +1212,15 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 6592000000,
-        "output_per_mtok_ndollars": 32960000000,
-        "cache_read_per_mtok_ndollars": 329600000,
-        "cache_write_per_mtok_ndollars": 8240000000,
+        "input_per_mtok_ndollars": 4120000000,
+        "output_per_mtok_ndollars": 20600000000,
+        "cache_read_per_mtok_ndollars": 206000000,
+        "cache_write_per_mtok_ndollars": 5150000000,
         "long_context_threshold_tokens": 272000,
-        "long_context_input_per_mtok_ndollars": 13184000000,
-        "long_context_output_per_mtok_ndollars": 49440000000,
-        "long_context_cache_read_per_mtok_ndollars": 659200000,
-        "long_context_cache_write_per_mtok_ndollars": 16480000000
+        "long_context_input_per_mtok_ndollars": 8240000000,
+        "long_context_output_per_mtok_ndollars": 30900000000,
+        "long_context_cache_read_per_mtok_ndollars": 412000000,
+        "long_context_cache_write_per_mtok_ndollars": 10300000000
       },
       "budget_rates": {
         "input": 16000000000,
@@ -1291,9 +1237,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 49734580,
-        "output_per_mtok_ndollars": 213148200,
-        "cache_read_per_mtok_ndollars": 24867290
+        "input_per_mtok_ndollars": 52625790,
+        "output_per_mtok_ndollars": 225539100,
+        "cache_read_per_mtok_ndollars": 26312895
       },
       "budget_rates": {
         "input": 70000000,
@@ -1310,9 +1256,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 1621941000,
-        "output_per_mtok_ndollars": 8109705000,
-        "cache_read_per_mtok_ndollars": 162194100
+        "input_per_mtok_ndollars": 1569411000,
+        "output_per_mtok_ndollars": 7847055000,
+        "cache_read_per_mtok_ndollars": 156941100
       },
       "budget_rates": {
         "input": 3000000000,
@@ -1329,9 +1275,9 @@
       "tools": true,
       "confidential": true,
       "pricing": {
-        "input_per_mtok_ndollars": 2533800000,
-        "output_per_mtok_ndollars": 12669000000,
-        "cache_read_per_mtok_ndollars": 253380000
+        "input_per_mtok_ndollars": 1988106000,
+        "output_per_mtok_ndollars": 9940530000,
+        "cache_read_per_mtok_ndollars": 198810600
       },
       "budget_rates": {
         "input": 3000000000,
@@ -1348,9 +1294,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 1190474000,
-        "output_per_mtok_ndollars": 5952370000,
-        "cache_read_per_mtok_ndollars": 119047400
+        "input_per_mtok_ndollars": 1149274000,
+        "output_per_mtok_ndollars": 5746370000,
+        "cache_read_per_mtok_ndollars": 114927400
       },
       "budget_rates": {
         "input": 2000000000,
@@ -1367,9 +1313,28 @@
       "tools": false,
       "confidential": false,
       "pricing": {
-        "output_per_video_second_ndollars": 57680000
+        "output_per_video_second_ndollars": 57671760
       },
       "budget_rates": null
+    },
+    "qwen3.5-27b-tee": {
+      "api_shapes": [
+        "chat.completions"
+      ],
+      "available": true,
+      "tools": true,
+      "confidential": true,
+      "pricing": {
+        "input_per_mtok_ndollars": 275010000,
+        "output_per_mtok_ndollars": 2200080000,
+        "cache_read_per_mtok_ndollars": 275010000
+      },
+      "budget_rates": {
+        "input": 300000000,
+        "output": 2400000000,
+        "cache_read": 300000000,
+        "cache_write": 300000000
+      }
     },
     "qwen3.6-27b-tee": {
       "api_shapes": [
@@ -1379,15 +1344,15 @@
       "tools": true,
       "confidential": true,
       "pricing": {
-        "input_per_mtok_ndollars": 293550000,
-        "output_per_mtok_ndollars": 1957000000,
-        "cache_read_per_mtok_ndollars": 29355000
+        "input_per_mtok_ndollars": 531480000,
+        "output_per_mtok_ndollars": 3188880000,
+        "cache_read_per_mtok_ndollars": 531480000
       },
       "budget_rates": {
-        "input": 300000000,
-        "output": 2000000000,
-        "cache_read": 300000000,
-        "cache_write": 300000000
+        "input": 600000000,
+        "output": 3600000000,
+        "cache_read": 600000000,
+        "cache_write": 600000000
       }
     },
     "qwen3.6-35b-a3b": {
@@ -1417,9 +1382,9 @@
       "tools": true,
       "confidential": false,
       "pricing": {
-        "input_per_mtok_ndollars": 59585500,
-        "output_per_mtok_ndollars": 357513000,
-        "cache_read_per_mtok_ndollars": 11917100
+        "input_per_mtok_ndollars": 58452500,
+        "output_per_mtok_ndollars": 350715000,
+        "cache_read_per_mtok_ndollars": 11690500
       },
       "budget_rates": {
         "input": 500000000,
@@ -1436,9 +1401,9 @@
       "tools": true,
       "confidential": true,
       "pricing": {
-        "input_per_mtok_ndollars": 194604080,
-        "output_per_mtok_ndollars": 1459530600,
-        "cache_read_per_mtok_ndollars": 19460408
+        "input_per_mtok_ndollars": 194649400,
+        "output_per_mtok_ndollars": 1459870500,
+        "cache_read_per_mtok_ndollars": 19464940
       },
       "budget_rates": {
         "input": 440000000,
